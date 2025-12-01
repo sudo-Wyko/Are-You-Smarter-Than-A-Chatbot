@@ -1,0 +1,22 @@
+# Maven Build Output
+target/
+
+# IDE Settings
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Java Compiled Files (just in case)
+*.class
+
+# Logs
+*.log
+
+# OS System Files
+.DS_Store
+Thumbs.db
+
+dependency-reduced-pom.xml
